@@ -1,5 +1,6 @@
 import { ArrowRightIcon } from 'lucide-react';
 
+import { Link } from '@/components/Link';
 import { Panel, PanelTitle } from '@/components/Panel';
 import { Text } from '@/components/Text';
 import { formatNumber } from '@/utils/format';
@@ -17,9 +18,9 @@ export function PopularRepos({ repos }: PopularReposProps) {
     <Panel className={styles.ranking}>
       <PanelTitle>
         <h2>Популярные репозитории</h2>
-        <a href="#/repos">
+        <Link href="#/repos">
           Все репозитории <ArrowRightIcon size="1em" />
-        </a>
+        </Link>
       </PanelTitle>
       <Text variant="muted">До пяти репозиториев по числу звёзд</Text>
       {top.length ? (

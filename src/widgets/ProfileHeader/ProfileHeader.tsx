@@ -32,7 +32,7 @@ export function ProfileHeader({ profile }: ProfileHeaderProps) {
           <Text variant="muted">{[profile.location, profile.company].filter(Boolean).join(' · ')}</Text>
         )}
       </div>
-      <ButtonLink href={`https://github.com/${encodeURIComponent(profile.login)}`} target="_blank" rel="noreferrer">
+      <ButtonLink variant="secondary" href={`https://github.com/${encodeURIComponent(profile.login)}`} target="_blank" rel="noreferrer">
         GitHub <ArrowUpRightIcon size="1em" />
       </ButtonLink>
     </Container>

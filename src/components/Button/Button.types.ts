@@ -1,9 +1,12 @@
 import type { ComponentProps } from 'react';
 
-export type ButtonVariant = 'primary' | 'secondary';
+import type { LinkProps } from '@/components/Link';
 
-export type ButtonProps = ComponentProps<'button'> & {
+export type ButtonVariant = 'primary' | 'secondary' | 'text';
+
+type ButtonStyleProps = {
   variant?: ButtonVariant;
 };
 
-export type ButtonLinkProps = ComponentProps<'a'>;
+export type ButtonProps = ComponentProps<'button'> & ButtonStyleProps;
+export type ButtonLinkProps = LinkProps & ButtonStyleProps;

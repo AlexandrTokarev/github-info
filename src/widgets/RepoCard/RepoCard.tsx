@@ -1,6 +1,7 @@
 import { ArrowUpRightIcon, StarIcon } from 'lucide-react';
 
 import { Accordion } from '@/components/Accordion';
+import { Link } from '@/components/Link';
 import { cn } from '@/utils/cn';
 import { formatDate, formatNumber } from '@/utils/format';
 
@@ -47,9 +48,9 @@ export function RepoCard({ repo, className }: RepoCardProps) {
         ))}
       </div>
       {repo.html_url && (
-        <a className={styles.textLink} href={repo.html_url} target="_blank" rel="noreferrer">
+        <Link className={styles.textLink} href={repo.html_url} target="_blank" rel="noreferrer">
           Открыть на GitHub <ArrowUpRightIcon size="1em" />
-        </a>
+        </Link>
       )}
     </Accordion>
   );

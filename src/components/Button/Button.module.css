@@ -1,11 +1,17 @@
+.primary,
+.secondary {
+  display: inline-block;
+  padding: 7px 10px;
+  white-space: nowrap;
+  font-size: 13px;
+  text-decoration: none;
+}
+
 .primary {
   border: 0;
   border-radius: 5px;
-  padding: 7px 10px;
   background: var(--accent);
   color: #fff;
-  white-space: nowrap;
-  font-size: 13px;
   font-weight: 650;
 }
 
@@ -15,12 +21,20 @@
 }
 
 .secondary {
-  display: inline-block;
-  padding: 7px 10px;
   border: 1px solid var(--line);
   border-radius: 6px;
   background: var(--surface);
   color: var(--accent);
-  white-space: nowrap;
-  font-size: 13px;
+}
+
+:where(.text) {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  text-align: inherit;
+}
+
+:where(.text):hover:where(:not(:disabled)) {
+  text-decoration: underline;
 }

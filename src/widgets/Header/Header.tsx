@@ -4,6 +4,7 @@ import { SearchCodeIcon, SearchIcon } from 'lucide-react';
 import { Button } from '@/components/Button';
 import { Container } from '@/components/Container';
 import { Input } from '@/components/Input';
+import { Link } from '@/components/Link';
 import { usePage } from '@/context/page';
 import { useGitHub } from '@/hooks/useGithub';
 import { useUrlSearch } from '@/hooks/useUrlSearch';
@@ -36,12 +37,12 @@ export function Header() {
   return (
     <header className={styles.topbar}>
       <Container className={styles.topbarInner}>
-        <a href="#/overview" className={styles.brand}>
+        <Link href="#/overview" className={styles.brand}>
           <span className={styles.brandIcon}>
             <SearchCodeIcon />
           </span>
           GitHub Lens
-        </a>
+        </Link>
         <form onSubmit={handleSubmit} className={styles.search}>
           <SearchIcon size={19} strokeWidth={1.6} />
           <Input

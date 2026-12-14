@@ -1,4 +1,5 @@
 import { Container } from '@/components/Container';
+import { Link } from '@/components/Link';
 import { pages } from '@/constants/page';
 import { usePage } from '@/context/page';
 
@@ -11,10 +12,10 @@ export function Navigation() {
     <Container>
       <nav className={styles.tabs} aria-label="Разделы профиля">
         {pages.map(({ key, label, icon: Icon }) => (
-          <a key={key} href="#" aria-current={page === key ? 'page' : undefined} onClick={() => setPage(key)}>
+          <Link key={key} href="#" aria-current={page === key ? 'page' : undefined} onClick={() => setPage(key)}>
             <Icon size={19} strokeWidth={1.6} />
             {label}
-          </a>
+          </Link>
         ))}
       </nav>
     </Container>

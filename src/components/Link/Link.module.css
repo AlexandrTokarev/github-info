@@ -1,0 +1,8 @@
+:where(.link) {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+:where(.link:hover) {
+  text-decoration: underline;
+}
