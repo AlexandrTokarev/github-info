@@ -1,3 +1,4 @@
+import { Heading } from '@/components/Heading';
 import { Panel } from '@/components/Panel';
 import { Text } from '@/components/Text';
 import { formatDate } from '@/utils/format';
@@ -16,7 +17,7 @@ export function RecentPage({ repos }: RecentPageProps) {
     <div className={styles.activityStack}>
       <PushChart repos={repos} />
       <Panel>
-        <h2>Недавние обновления</h2>
+        <Heading level={2}>Недавние обновления</Heading>
         <Text variant="muted">Последний push в каждом репозитории · до 12 репозиториев</Text>
         {recent.length ? (
           <ul className={styles.timeline}>

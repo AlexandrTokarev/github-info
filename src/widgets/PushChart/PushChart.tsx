@@ -1,3 +1,4 @@
+import { Heading } from '@/components/Heading';
 import { Panel, PanelTitle } from '@/components/Panel';
 import { Text } from '@/components/Text';
 
@@ -29,7 +30,7 @@ export function PushChart({ repos }: PushChartProps) {
   return (
     <Panel>
       <PanelTitle>
-        <h2>Обновления репозиториев</h2>
+        <Heading level={2}>Обновления репозиториев</Heading>
         <span className={styles.period}>12 месяцев</span>
       </PanelTitle>
       <Text variant="muted">По месяцу последнего push в каждом репозитории.</Text>

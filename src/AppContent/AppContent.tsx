@@ -1,4 +1,5 @@
 import { Container } from '@/components/Container';
+import { Heading } from '@/components/Heading';
 import { Text } from '@/components/Text';
 import { usePage } from '@/context/page';
 import { useGitHub } from '@/hooks/useGithub';
@@ -17,9 +18,9 @@ const AppContent = () => {
   return (
     <main>
       {loading && (
-        <p className={styles.notice} role="status">
+        <Text className={styles.notice} role="status">
           Загружаем профиль и репозитории…
-        </p>
+        </Text>
       )}
 
       {profile ? (
@@ -30,7 +31,7 @@ const AppContent = () => {
           </div>
           <Container className={styles.pageBody}>
             <div className={styles.pageHeading}>
-              <h1>{pageInfo.label}</h1>
+              <Heading level={1}>{pageInfo.label}</Heading>
               <Text variant="muted">{pageInfo.description}</Text>
             </div>
             {page === 'overview' && <OverviewPage profile={profile} repos={repos} />}

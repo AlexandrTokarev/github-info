@@ -11,9 +11,9 @@ export function Navigation() {
   return (
     <Container>
       <nav className={styles.tabs} aria-label="Разделы профиля">
-        {pages.map(({ key, label, icon: Icon }) => (
+        {pages.map(({ key, label, icon: PageIcon }) => (
           <Link key={key} href="#" aria-current={page === key ? 'page' : undefined} onClick={() => setPage(key)}>
-            <Icon size={19} strokeWidth={1.6} />
+            <PageIcon size={19} strokeWidth={1.6} />
             {label}
           </Link>
         ))}

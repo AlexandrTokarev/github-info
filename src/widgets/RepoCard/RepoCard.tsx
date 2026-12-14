@@ -2,6 +2,7 @@ import { ArrowUpRightIcon, StarIcon } from 'lucide-react';
 
 import { Accordion } from '@/components/Accordion';
 import { Link } from '@/components/Link';
+import { Text } from '@/components/Text';
 import { cn } from '@/utils/cn';
 import { formatDate, formatNumber } from '@/utils/format';
 
@@ -33,7 +34,7 @@ export function RepoCard({ repo, className }: RepoCardProps) {
         </span>
       }
     >
-      <p>{repo.description || 'Описание отсутствует.'}</p>
+      <Text>{repo.description || 'Описание отсутствует.'}</Text>
       <dl className={styles.repoDetails}>
         {details.map(([label, value]) => (
           <div key={label}>

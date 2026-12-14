@@ -22,12 +22,12 @@ export function ProfileHeader({ profile }: ProfileHeaderProps) {
       )}
       <div className={styles.identity}>
         <div className={styles.profileTitle}>
-          <p>{profile.name || profile.login}</p>
+          <Text>{profile.name || profile.login}</Text>
         </div>
         <Text variant="muted">
           @{profile.login} · {formatNumber(profile.following)} подписок · На GitHub с {formatDate(profile.created_at)}
         </Text>
-        {profile.bio && <p className={styles.profileBio}>{profile.bio}</p>}
+        {profile.bio && <Text className={styles.profileBio}>{profile.bio}</Text>}
         {(profile.location || profile.company) && (
           <Text variant="muted">{[profile.location, profile.company].filter(Boolean).join(' · ')}</Text>
         )}

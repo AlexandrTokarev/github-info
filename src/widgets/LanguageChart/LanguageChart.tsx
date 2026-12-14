@@ -1,3 +1,4 @@
+import { Heading } from '@/components/Heading';
 import { Panel } from '@/components/Panel';
 import { Text } from '@/components/Text';
 import { formatNumber } from '@/utils/format';
@@ -18,7 +19,7 @@ export function LanguageChart({ repos }: LanguageChartProps) {
 
   return (
     <Panel>
-      <h2>Языки</h2>
+      <Heading level={2}>Языки</Heading>
       <Text variant="muted">По основному языку каждого репозитория</Text>
       {chartLanguages.length ? (
         <>

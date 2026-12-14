@@ -1,3 +1,7 @@
+:where(.text) {
+  margin: 0;
+}
+
 .muted {
   font-size: 13px;
   color: var(--ink-soft);
