@@ -1,7 +1,7 @@
-import { useContext } from 'react';
+import { use } from 'react';
 
-import { GitHubContext } from '@/context/GitHubContext';
+import { GitHubContext } from '@/context/github';
 
 export const useGitHub = () => {
-  return useContext(GitHubContext);
+  return use(GitHubContext);
 };

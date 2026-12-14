@@ -1,0 +1,48 @@
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-block: 23px 13px;
+}
+
+.avatar {
+  width: 59px;
+  height: 59px;
+  border-radius: 13px;
+  flex: none;
+}
+
+.avatarFallback {
+  display: grid;
+  place-items: center;
+  color: #164e83;
+  background: #c7e2fa;
+  font-size: 21px;
+  font-family: inherit;
+}
+
+.identity {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.profileTitle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.profileBio {
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+@media (max-width: 470px) {
+  .profile {
+    flex-wrap: wrap;
+  }
+}

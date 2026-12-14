@@ -1,0 +1,35 @@
+.timeline {
+  padding: 0;
+  list-style: none;
+}
+
+.activityStack {
+  display: grid;
+  gap: 12px;
+}
+
+.timeline li {
+  display: grid;
+  grid-template-columns: minmax(108px, 1fr) 5fr;
+  border-top: 1px solid var(--line);
+}
+
+.timeline time {
+  font-size: 13px;
+  padding: 12px 8px 8px 0;
+  color: var(--ink-soft);
+}
+
+.timeline .timelineCard {
+  border: 0;
+}
+
+@media (max-width: 470px) {
+  .timeline li {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline .timelineCard {
+    padding-top: 4px;
+  }
+}

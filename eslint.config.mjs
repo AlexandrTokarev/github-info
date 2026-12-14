@@ -109,4 +109,21 @@ export default defineConfig([
       'simple-import-sort/exports': 'error',
     },
   },
+  {
+    files: ['**/*.{js,jsx,ts,tsx}'],
+    ignores: ['src/utils/cn.ts'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              group: ['clsx', 'clsx/**'],
+              message: "Используйте import { cn } from '@/utils/cn'.",
+            },
+          ],
+        },
+      ],
+    },
+  },
 ]);

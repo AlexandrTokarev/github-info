@@ -1,0 +1,10 @@
+.muted {
+  font-size: 13px;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+.empty {
+  padding: 12px 0;
+  color: var(--ink-soft);
+}

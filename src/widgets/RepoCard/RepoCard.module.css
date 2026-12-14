@@ -1,0 +1,65 @@
+.tags span {
+  padding: 3px 7px;
+  border-radius: 4px;
+  background: #f4f9ff;
+  color: #285983;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.repoCard {
+  border-top: 1px solid var(--line);
+  padding: 11px 0;
+  overflow-wrap: anywhere;
+}
+
+.repoName {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.repoMeta {
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.repoMeta span {
+  color: #3d5772;
+  margin-left: 6px;
+  white-space: nowrap;
+}
+
+.repoCard p {
+  margin-top: 9px;
+  font-size: 14px;
+}
+
+.repoDetails {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+  font-size: 13px;
+}
+
+.repoDetails dt {
+  color: var(--ink-soft);
+}
+
+.repoDetails dd {
+  margin: 3px 0 0;
+  font-weight: 600;
+}
+
+.tags {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.textLink {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}

@@ -1,26 +1,15 @@
-import { Container } from 'react-bootstrap';
-import { ToastContainer } from 'react-toastify';
+import { GitHubProvider } from './context/github';
+import { PageProvider } from './context/page';
+import { Header } from './widgets/Header';
+import { AppContent } from './AppContent';
 
-import { Header } from './components/Header/Header';
-import { Repositories } from './components/Repositories/Repositories';
-import { Search } from './components/Search/Search';
-import { UserCard } from './components/UserCard/UserCard';
-import { GitHubProvider } from './context/GitHubContext';
-
-import 'react-toastify/dist/ReactToastify.css';
-
-const App = () => {
+export default function App() {
   return (
     <GitHubProvider>
-      <ToastContainer position="top-right" autoClose={5000} />
-      <Header />
-      <Container className="pt-3 pb-3">
-        <Search />
-        <UserCard />
-        <Repositories />
-      </Container>
+      <PageProvider>
+        <Header />
+        <AppContent />
+      </PageProvider>
     </GitHubProvider>
   );
-};
-
-export default App;
+}

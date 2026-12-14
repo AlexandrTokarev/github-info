@@ -1,0 +1,47 @@
+.languageBar {
+  display: flex;
+  gap: 3px;
+  height: 12px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.languageBar span {
+  flex-basis: 0;
+}
+
+.languages {
+  padding: 0;
+  list-style: none;
+}
+
+.languages li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.languages strong {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.languages small {
+  display: inline-block;
+  min-width: 31px;
+  text-align: right;
+  color: var(--ink-soft);
+  font-weight: 400;
+  font-size: 11px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+}

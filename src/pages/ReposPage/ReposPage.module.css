@@ -1,0 +1,14 @@
+.filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 0 0 12px;
+}
+
+.query {
+  flex: 1 1 220px;
+}
+
+.more {
+  margin-top: 10px;
+}

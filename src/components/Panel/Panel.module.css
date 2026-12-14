@@ -1,0 +1,23 @@
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  min-width: 0;
+  padding: 16px;
+}
+
+.panel > p:first-of-type {
+  margin: 5px 0 13px;
+}
+
+.panelTitle {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 7px 12px;
+  flex-wrap: wrap;
+}
+
+.panelTitle a {
+  font-size: 12px;
+}

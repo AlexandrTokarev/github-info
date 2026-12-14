@@ -1,25 +1,101 @@
-@import "~bootstrap/scss/bootstrap";
-
-* {
-  padding: 0px;
-  margin: 0px;
-  border: none;
+:root {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #172a40;
+  background: #f6f9fc;
+  --surface: #fff;
+  --ink: #172a40;
+  --ink-soft: #4f6176;
+  --accent: #1c5c9d;
+  --line: #d8e4ef;
+  --wash: #e7f1fc;
+  font-synthesis: none;
 }
 
-*,
-*::before,
-*::after {
+* {
   box-sizing: border-box;
 }
 
-/* Links */
+body {
+  margin: 0;
+}
 
-a,
-a:link,
-a:visited {
+h1 {
+  margin: 0;
+}
+
+h2 {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+ol {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+}
+
+dl {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
   text-decoration: none;
 }
 
 a:hover {
-  text-decoration: none;
+  text-decoration: underline;
+}
+
+button {
+  font: inherit;
+}
+
+input {
+  font: inherit;
+}
+
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+summary {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 2px solid #2869ac;
+  outline-offset: 3px;
+}
+
+h1 {
+  font-size: clamp(25px, 4vw, 34px);
+  font-family: inherit;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+h2 {
+  font-size: 16px;
+  letter-spacing: -0.02em;
+  font-weight: 750;
+}
+
+.lucide {
+  vertical-align: -0.125em;
 }

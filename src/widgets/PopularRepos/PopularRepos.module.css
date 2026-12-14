@@ -1,0 +1,39 @@
+.ranking {
+  grid-column: 1 / -1;
+}
+
+.rankChart {
+  padding: 0;
+  list-style: none;
+}
+
+.rankChart li + li {
+  margin-top: 9px;
+}
+
+.rankLabel {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  margin-bottom: 4px;
+  overflow-wrap: anywhere;
+}
+
+.rankLabel strong {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.rankTrack {
+  background: #eaf2fa;
+  border-radius: 3px;
+  height: 5px;
+  overflow: hidden;
+}
+
+.rankTrack span {
+  display: block;
+  background: #458fce;
+  height: 100%;
+}
